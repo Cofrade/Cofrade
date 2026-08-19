@@ -2,8 +2,7 @@
 
 ### 🚀 Junior Backend Developer | Python • Flask • SQL
 
-Técnico Superior en ASIR apasionado por el desarrollo web y la programación.
-He completado CS50x de Harvard donde he aprendido a construir aplicaciones reales.
+Junior Backend Developer especializado en Python, Flask y SQL. Cuento con experiencia profesional en soporte técnico y formación en sistemas. He completado CS50x de Harvard y desarrollo proyectos web y aplicaciones utilizando diferentes tecnologías.
 
 ---
 
