@@ -1,6 +1,6 @@
 # Hey, soy Jorge Cofrade 👋
 
-### 🚀 Junior Developer | ASIR | CS50x Harvard
+### 🚀 Junior Backend Developer | Python • Flask • SQL
 
 Técnico Superior en ASIR apasionado por el desarrollo web y la programación.
 He completado CS50x de Harvard donde he aprendido a construir aplicaciones reales.
