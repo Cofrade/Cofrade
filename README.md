@@ -6,13 +6,7 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 
 <a href="https://www.linkedin.com/in/jorge-cofrade-a52399290"><img src="assets/linkedin.svg" width="44" alt="LinkedIn"></a>&nbsp;<a href="mailto:j.cofrade01@gmail.com"><img src="assets/correo.svg" width="44" alt="Correo: j.cofrade01@gmail.com"></a>
 
-## Panel de sorter
-
-<a href="https://github.com/ZetaX6/panel-sorter"><img src="https://raw.githubusercontent.com/ZetaX6/panel-sorter/main/docs/linea.gif" width="100%" alt="Los paquetes entran por cuatro sitios, pasan por el escáner y bajan por su desvío"></a>
-
-[**Panel de sorter**](https://github.com/ZetaX6/panel-sorter) simula una línea de paquetería: lee, pesa y mide cada paquete, lo lleva a su salida y guarda los rechazos y las paradas en una base de datos. C#, ASP.NET Core y SQLite. Hecho con ayuda de IA.
-
-## Más proyectos
+## Proyectos
 
 <table>
   <tr>
