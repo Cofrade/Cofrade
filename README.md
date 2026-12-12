@@ -8,7 +8,7 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 
 ## Panel de sorter
 
-<a href="https://github.com/ZetaX6/panel-sorter"><img src="https://raw.githubusercontent.com/ZetaX6/panel-sorter/main/docs/panel.jpg" width="100%" alt="Plano de una línea de paquetería con cuatro entradas, escáner y cinco desvíos"></a>
+<a href="https://github.com/ZetaX6/panel-sorter"><img src="https://raw.githubusercontent.com/ZetaX6/panel-sorter/main/docs/linea.gif" width="100%" alt="Los paquetes entran por cuatro sitios, pasan por el escáner y bajan por su desvío"></a>
 
 [**Panel de sorter**](https://github.com/ZetaX6/panel-sorter) simula una línea de paquetería: lee, pesa y mide cada paquete, lo lleva a su salida y guarda los rechazos y las paradas en una base de datos. C#, ASP.NET Core y SQLite. Hecho con ayuda de IA.
 
