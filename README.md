@@ -1,41 +1,50 @@
-# Hey, soy Jorge Cofrade 👋
+<img src="assets/portada.svg" width="100%" alt="Jorge Cofrade, técnico de soporte IT y desarrollador junior. Una cinta transportadora lleva cajas con Python, SQLite, Flask, C#, FastAPI, JavaScript, Linux, React, Git y TypeScript.">
 
-### 🚀 Junior Backend Developer | Python • Flask • SQL
+He trabajado año y medio en soporte técnico de nivel 1 y 2, y antes en almacén y planta industrial. Ahora estudio Desarrollo de Aplicaciones Web y busco un puesto donde el software mueva máquinas y procesos reales.
 
-Junior Backend Developer especializado en Python, Flask y SQL. Cuento con experiencia profesional en soporte técnico y formación en sistemas. He completado CS50x de Harvard y desarrollo proyectos web y aplicaciones utilizando diferentes tecnologías.
+Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he formado en programación de **PLC**.
 
----
+<a href="https://www.linkedin.com/in/jorge-cofrade-a52399290"><img src="assets/linkedin.svg" width="44" alt="LinkedIn"></a>&nbsp;<a href="mailto:j.cofrade01@gmail.com"><img src="assets/correo.svg" width="44" alt="Correo: j.cofrade01@gmail.com"></a>
 
-### 🛠️ Tecnologías
+## Panel de sorter
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+<a href="https://github.com/ZetaX6/panel-sorter"><img src="https://raw.githubusercontent.com/ZetaX6/panel-sorter/main/docs/panel.jpg" width="100%" alt="Plano de una línea de paquetería con cuatro entradas, escáner y cinco desvíos"></a>
 
----
+[**Panel de sorter**](https://github.com/ZetaX6/panel-sorter) simula una línea de paquetería: lee, pesa y mide cada paquete, lo lleva a su salida y guarda los rechazos y las paradas en una base de datos. C#, ASP.NET Core y SQLite. Hecho con ayuda de IA.
 
-### 📂 Proyectos destacados
+## Más proyectos
 
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| [BMW Garage](https://github.com/ZetaX6/bmw-garage) | App web para gestionar colecciones de BMWs | Python, Flask, SQLite |
-| [Finance](https://github.com/ZetaX6/finance) | App de bolsa con compra y venta de acciones | Python, Flask, SQLite |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZetaX6/bmw-garage"><img src="assets/bmw-garage.jpg" width="100%" alt="Pantalla de estadísticas de BMW Garage"></a>
+      <h3><a href="https://github.com/ZetaX6/bmw-garage">BMW Garage</a></h3>
+      <p>Colección de coches con usuarios y estadísticas. Proyecto final de CS50x.<br><sub>Python, Flask y SQLite</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZetaX6/bmw-fastapi"><img src="assets/bmw-fastapi.jpg" width="100%" alt="Documentación interactiva de la API de coches"></a>
+      <h3><a href="https://github.com/ZetaX6/bmw-fastapi">BMW FastAPI</a></h3>
+      <p>API REST para consultar, crear, modificar y eliminar coches.<br><sub>Python y FastAPI</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZetaX6/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a>
+      <h3><a href="https://github.com/ZetaX6/Bloc-Notas-AI">Bloc Notas AI</a></h3>
+      <p>Notas que se resumen y se convierten en tareas con IA.<br><sub>TypeScript, Next.js y FastAPI</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZetaX6/WeatherPulse"><img src="assets/weatherpulse.jpg" width="100%" alt="El tiempo en Madrid en WeatherPulse"></a>
+      <h3><a href="https://github.com/ZetaX6/WeatherPulse">WeatherPulse</a></h3>
+      <p>El tiempo y la previsión de cinco días de la ciudad que busques.<br><sub>React y Vite</sub></p>
+    </td>
+  </tr>
+</table>
 
----
+## Formación
 
-### 📫 Contacto
+- **Desarrollo de Aplicaciones Web (DAW)**, iLERNA. En curso.
+- **CS50x**, Harvard University. 2026.
+- **Automatización y programación con PLC**, 220 h, Edutin Academy. 2026.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/jorge-cofrade-a52399290)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:j.cofrade01@gmail.com)
-
----
-
-⭐ **Abierto a oportunidades como Junior Developer**
+<sub>Los iconos son de <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, con licencia MIT.</sub>
