@@ -10,23 +10,23 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/ZetaX6/bmw-garage"><img src="assets/bmw-garage.jpg" width="100%" alt="Pantalla de estadísticas de BMW Garage"></a></td>
+    <td width="50%"><a href="https://github.com/Cofrade/bmw-garage"><img src="assets/bmw-garage.jpg" width="100%" alt="Pantalla de estadísticas de BMW Garage"></a></td>
     <td width="50%">
-      <h3><a href="https://github.com/ZetaX6/bmw-garage">BMW Garage</a></h3>
+      <h3><a href="https://github.com/Cofrade/bmw-garage">BMW Garage</a></h3>
       <p>Colección de coches con usuarios y estadísticas. Proyecto final de CS50x.<br><sub>Python, Flask y SQLite</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/ZetaX6/bmw-fastapi"><img src="assets/bmw-fastapi.jpg" width="100%" alt="Documentación interactiva de la API de coches"></a></td>
+    <td width="50%"><a href="https://github.com/Cofrade/bmw-fastapi"><img src="assets/bmw-fastapi.jpg" width="100%" alt="Documentación interactiva de la API de coches"></a></td>
     <td width="50%">
-      <h3><a href="https://github.com/ZetaX6/bmw-fastapi">BMW FastAPI</a></h3>
+      <h3><a href="https://github.com/Cofrade/bmw-fastapi">BMW FastAPI</a></h3>
       <p>API REST para consultar, crear, modificar y eliminar coches.<br><sub>Python y FastAPI</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/ZetaX6/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a></td>
+    <td width="50%"><a href="https://github.com/Cofrade/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a></td>
     <td width="50%">
-      <h3><a href="https://github.com/ZetaX6/Bloc-Notas-AI">Bloc Notas AI</a></h3>
+      <h3><a href="https://github.com/Cofrade/Bloc-Notas-AI">Bloc Notas AI</a></h3>
       <p>Notas que se resumen y se convierten en tareas con IA.<br><sub>TypeScript, Next.js y FastAPI</sub></p>
     </td>
   </tr>
