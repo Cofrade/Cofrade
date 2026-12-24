@@ -16,11 +16,20 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 
 Sistema de incidencias IT que decide la prioridad de cada aviso, lo asigna y controla los plazos. Es el trabajo que hacía en soporte, convertido en software.<br><sub>Python, FastAPI, PostgreSQL, TypeScript, Next.js y Docker</sub>
 
-### [mcp-averias](https://github.com/Cofrade/mcp-averias)
-
-<a href="https://github.com/Cofrade/mcp-averias"><img src="assets/mcp-averias.jpg" width="100%" alt="Un agente consulta los logs de una tienda para encontrar una avería"></a>
-
-Servidor MCP para que un agente de IA investigue averías en logs y bases de datos, sin poder modificar nada.<br><sub>Python, MCP y SQLite</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Cofrade/vigia"><img src="assets/vigia.jpg" width="100%" alt="Panel de Vigía con la latencia de tres servicios"></a>
+      <h3><a href="https://github.com/Cofrade/vigia">Vigía</a></h3>
+      <p>Monitor de APIs: comprueba servicios, mide su latencia y avisa cuando uno se cae, sin perder ningún aviso.<br><sub>Python, asyncio, PostgreSQL, React y Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Cofrade/mcp-averias"><img src="assets/mcp-averias.jpg" width="100%" alt="Un agente consulta los logs de una tienda para encontrar una avería"></a>
+      <h3><a href="https://github.com/Cofrade/mcp-averias">mcp-averias</a></h3>
+      <p>Servidor MCP para que un agente de IA investigue averías en logs y bases de datos, sin poder modificar nada.<br><sub>Python, MCP y SQLite</sub></p>
+    </td>
+  </tr>
+</table>
 
 ## Formación
 
