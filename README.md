@@ -21,7 +21,7 @@ Sistema de incidencias IT que decide la prioridad de cada aviso, lo asigna y con
     <td width="50%" valign="top">
       <a href="https://github.com/Cofrade/vigia"><img src="assets/vigia.jpg" width="100%" alt="Panel de Vigía con la latencia de tres servicios"></a>
       <h3><a href="https://github.com/Cofrade/vigia">Vigía</a></h3>
-      <p>Monitor de APIs: comprueba servicios, mide su latencia y avisa cuando uno se cae, sin perder ningún aviso.<br><sub>Python, asyncio, PostgreSQL, React y Docker</sub></p>
+      <p>Monitor de APIs: comprueba servicios, mide su latencia y avisa cuando uno se cae y cuando se recupera.<br><sub>Python, asyncio, PostgreSQL, React y Docker</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Cofrade/mcp-averias"><img src="assets/mcp-averias.jpg" width="100%" alt="Un agente consulta los logs de una tienda para encontrar una avería"></a>
