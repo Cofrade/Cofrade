@@ -16,25 +16,16 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 
 Sistema de incidencias IT que decide la prioridad de cada aviso, lo asigna y controla los plazos. Es el trabajo que hacía en soporte, convertido en software.<br><sub>Python, FastAPI, PostgreSQL, TypeScript, Next.js y Docker</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cofrade/mcp-averias"><img src="assets/mcp-averias.jpg" width="100%" alt="Un agente consulta los logs de una tienda para encontrar una avería"></a>
-      <h3><a href="https://github.com/Cofrade/mcp-averias">mcp-averias</a></h3>
-      <p>Servidor MCP para que un agente de IA investigue averías en logs y bases de datos, sin poder modificar nada.<br><sub>Python, MCP y SQLite</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cofrade/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a>
-      <h3><a href="https://github.com/Cofrade/Bloc-Notas-AI">Bloc Notas AI</a></h3>
-      <p>Notas que se resumen y se convierten en tareas con IA.<br><sub>TypeScript, Next.js y FastAPI</sub></p>
-    </td>
-  </tr>
-</table>
+### [mcp-averias](https://github.com/Cofrade/mcp-averias)
+
+<a href="https://github.com/Cofrade/mcp-averias"><img src="assets/mcp-averias.jpg" width="100%" alt="Un agente consulta los logs de una tienda para encontrar una avería"></a>
+
+Servidor MCP para que un agente de IA investigue averías en logs y bases de datos, sin poder modificar nada.<br><sub>Python, MCP y SQLite</sub>
 
 ## Formación
 
 - **Desarrollo de Aplicaciones Web (DAW)**, iLERNA. En curso.
-- **CS50x**, Harvard University. 2026. Proyecto final: [BMW Garage](https://github.com/Cofrade/bmw-garage).
+- **CS50x**, Harvard University. 2026.
 - **Automatización y programación con PLC**, 220 h, Edutin Academy. 2026.
 
 <img src="assets/cierre.gif" width="100%" alt="La luna reflejada en un lago, dibujada con caracteres de texto.">
