@@ -19,14 +19,14 @@ Sistema de incidencias IT que decide la prioridad de cada aviso, lo asigna y con
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Cofrade/mcp-averias"><img src="assets/mcp-averias.jpg" width="100%" alt="Un agente consulta los logs de una tienda para encontrar una avería"></a>
+      <h3><a href="https://github.com/Cofrade/mcp-averias">mcp-averias</a></h3>
+      <p>Servidor MCP para que un agente de IA investigue averías en logs y bases de datos, sin poder modificar nada.<br><sub>Python, MCP y SQLite</sub></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Cofrade/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a>
       <h3><a href="https://github.com/Cofrade/Bloc-Notas-AI">Bloc Notas AI</a></h3>
       <p>Notas que se resumen y se convierten en tareas con IA.<br><sub>TypeScript, Next.js y FastAPI</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Cofrade/bmw-garage"><img src="assets/bmw-garage.jpg" width="100%" alt="Pantalla de estadísticas de BMW Garage"></a>
-      <h3><a href="https://github.com/Cofrade/bmw-garage">BMW Garage</a></h3>
-      <p>Colección de coches con usuarios y estadísticas. Proyecto final de CS50x.<br><sub>Python, Flask y SQLite</sub></p>
     </td>
   </tr>
 </table>
@@ -34,7 +34,7 @@ Sistema de incidencias IT que decide la prioridad de cada aviso, lo asigna y con
 ## Formación
 
 - **Desarrollo de Aplicaciones Web (DAW)**, iLERNA. En curso.
-- **CS50x**, Harvard University. 2026.
+- **CS50x**, Harvard University. 2026. Proyecto final: [BMW Garage](https://github.com/Cofrade/bmw-garage).
 - **Automatización y programación con PLC**, 220 h, Edutin Academy. 2026.
 
 <img src="assets/cierre.gif" width="100%" alt="La luna reflejada en un lago, dibujada con caracteres de texto.">
