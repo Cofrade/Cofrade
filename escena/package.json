@@ -3,12 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "portada": "node grabar.ts portada ../assets/portada.gif 1000 340",
-    "cierre": "node grabar.ts cierre ../assets/cierre.gif 1000 150"
+    "portada": "node grabar.mjs ../assets/portada.webp 1600 600 nombre=COFRADE",
+    "cierre": "node grabar.mjs ../assets/cierre.webp 1600 256 cierre"
   },
   "dependencies": {
-    "@fontsource/iosevka": "^5.3.1",
-    "@napi-rs/canvas": "^1.2.1",
-    "wawoff2": "^2.0.1"
+    "@fontsource/iosevka": "5.3.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "three": "0.188.0"
   }
 }
