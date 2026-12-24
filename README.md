@@ -1,4 +1,6 @@
-<img src="assets/portada.svg" width="100%" alt="Jorge Cofrade, técnico de soporte IT y desarrollador junior. Una cinta transportadora lleva cajas con Python, SQLite, Flask, C#, FastAPI, JavaScript, Linux, React, Git y TypeScript.">
+<img src="assets/portada.gif" width="100%" alt="Escena nocturna dibujada con caracteres de texto. Un servidor se cae y se pone en rojo; una persona llega con un farol, lo arregla y vuelve a estar en verde.">
+
+# Jorge Cofrade
 
 He trabajado año y medio en soporte técnico de nivel 1 y 2, y antes en almacén y planta industrial. Ahora estudio Desarrollo de Aplicaciones Web y busco un puesto donde el software mueva máquinas y procesos reales.
 
@@ -8,26 +10,23 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 
 ## Proyectos
 
+### [Triaje](https://github.com/Cofrade/triaje)
+
+<a href="https://github.com/Cofrade/triaje"><img src="assets/triaje.jpg" width="100%" alt="Cola de incidencias de Triaje, ordenada por lo que vence antes"></a>
+
+Sistema de incidencias IT que decide la prioridad de cada aviso, lo asigna y controla los plazos. Es el trabajo que hacía en soporte, convertido en software.<br><sub>Python, FastAPI, PostgreSQL, TypeScript, Next.js y Docker</sub>
+
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Cofrade/bmw-garage"><img src="assets/bmw-garage.jpg" width="100%" alt="Pantalla de estadísticas de BMW Garage"></a></td>
-    <td width="50%">
-      <h3><a href="https://github.com/Cofrade/bmw-garage">BMW Garage</a></h3>
-      <p>Colección de coches con usuarios y estadísticas. Proyecto final de CS50x.<br><sub>Python, Flask y SQLite</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Cofrade/bmw-fastapi"><img src="assets/bmw-fastapi.jpg" width="100%" alt="Documentación interactiva de la API de coches"></a></td>
-    <td width="50%">
-      <h3><a href="https://github.com/Cofrade/bmw-fastapi">BMW FastAPI</a></h3>
-      <p>API REST para consultar, crear, modificar y eliminar coches.<br><sub>Python y FastAPI</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Cofrade/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a></td>
-    <td width="50%">
+    <td width="50%" valign="top">
+      <a href="https://github.com/Cofrade/Bloc-Notas-AI"><img src="assets/bloc-notas.jpg" width="100%" alt="Una nota abierta en Bloc Notas AI"></a>
       <h3><a href="https://github.com/Cofrade/Bloc-Notas-AI">Bloc Notas AI</a></h3>
       <p>Notas que se resumen y se convierten en tareas con IA.<br><sub>TypeScript, Next.js y FastAPI</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Cofrade/bmw-garage"><img src="assets/bmw-garage.jpg" width="100%" alt="Pantalla de estadísticas de BMW Garage"></a>
+      <h3><a href="https://github.com/Cofrade/bmw-garage">BMW Garage</a></h3>
+      <p>Colección de coches con usuarios y estadísticas. Proyecto final de CS50x.<br><sub>Python, Flask y SQLite</sub></p>
     </td>
   </tr>
 </table>
@@ -38,4 +37,6 @@ Trabajo sobre todo con **Python y SQL**. Estoy empezando con **C#** y me he form
 - **CS50x**, Harvard University. 2026.
 - **Automatización y programación con PLC**, 220 h, Edutin Academy. 2026.
 
-<sub>Los iconos son de <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, con licencia MIT.</sub>
+<img src="assets/cierre.gif" width="100%" alt="La luna reflejada en un lago, dibujada con caracteres de texto.">
+
+<sub>Las escenas se dibujan con código, letra a letra: <a href="escena/escena.ts">así están hechas</a>. Inspiradas en los vídeos de <a href="https://www.tiktok.com/@ansenjeo">@ansenjeo</a>. Los iconos de contacto son de <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, con licencia MIT.</sub>

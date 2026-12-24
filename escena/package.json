@@ -1,0 +1,14 @@
+{
+  "name": "escena",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "portada": "node grabar.ts portada ../assets/portada.gif 1000 340",
+    "cierre": "node grabar.ts cierre ../assets/cierre.gif 1000 150"
+  },
+  "dependencies": {
+    "@fontsource/iosevka": "^5.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "wawoff2": "^2.0.1"
+  }
+}
